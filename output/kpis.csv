@@ -1,0 +1,13 @@
+package_id,brand,shelf_share,oos_flag
+test_0001,Pepsi,42.53,0
+test_0001,CocaCola,4.98,0
+test_0001,Clear,0.0,1
+test_0002,Pepsi,0.57,0
+test_0002,CocaCola,60.0,0
+test_0002,Clear,1.14,0
+test_0003,Pepsi,6.98,0
+test_0003,CocaCola,0.0,1
+test_0003,Clear,35.47,0
+test_0004,Pepsi,47.95,0
+test_0004,CocaCola,1.17,0
+test_0004,Clear,0.0,1
