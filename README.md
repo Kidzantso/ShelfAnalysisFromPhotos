@@ -2,6 +2,10 @@
 
 This project implements an **AI pipeline for retail shelf analysis**. It detects products from shelf photos, classifies them against a catalog using **multi‑embedding comparison**, and logs sessions for **before vs. after market comparisons**.
 
+# Output
+<img width="2985" height="4292" alt="classified_images_comparison" src="https://github.com/user-attachments/assets/18efe32f-a715-4ceb-b0af-33193316e74a" />
+<img width="4484" height="4482" alt="classified_images_with_kpis" src="https://github.com/user-attachments/assets/8d02b120-c380-4e2f-aff9-4a3115c6bc90" />
+
 ---
 
 ## 🚀 Features
@@ -99,4 +103,11 @@ This pipeline enables retailers and brands to:
 - Track **shelf share trends** over time.
 - Detect **out‑of‑stock issues** quickly.
 - Compare **visual evidence** of shelf changes between visits.
-``
+
+# Certificate recived for the project
+[CH-13 — AI for Competitive Shelf Analysis from Photos-certificate.pdf](https://github.com/user-attachments/files/26327854/CH-13.AI.for.Competitive.Shelf.Analysis.from.Photos-certificate.pdf)
+
+# Technical report
+[technical_report.docx](https://github.com/user-attachments/files/26327858/technical_report.docx)
+
+
